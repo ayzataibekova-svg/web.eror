@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Recipe App with API Integration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Recipe App</h1>
+
+    <div class="search-bar">
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Search recipes (e.g. chicken, pasta)..."
+      />
+      <button id="search-btn">Search</button>
+      <button id="random-btn" class="secondary">Random</button>
+    </div>
+
+    <p id="status" class="status"></p>
+    <p id="error" class="error hidden"></p>
+
+    <div id="recipes" class="recipes"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
